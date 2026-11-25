@@ -1,4 +1,6 @@
 # Large Drug Discovery Model (LDDM)
+[![bioRxiv preprint](https://img.shields.io/badge/bioRxiv-preprint-B31B1B)](https://doi.org/10.64898/2026.09.15.751537)
+[![Zenodo models and data](https://img.shields.io/badge/Zenodo-models%20%26%20data-007EC6)](https://doi.org/10.5281/zenodo.22754501)
 
 ![](docs/lddm.png)
 
